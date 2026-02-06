@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MINI4_EncoderBoard_Library")(type "KiCad")(uri "${KIPRJMOD}/MINI4_EncoderBoard_Library.kicad_sym")(options "")(descr ""))
+)
